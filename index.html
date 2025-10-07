@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de comandas</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-10">
+
+                <!-- Header -->
+                <div class="header-section">
+                    <h1><i class="fas fa-utensils me-3"></i> Sistema de Comandas</h1>
+                    <p class="mb-0">Bienvenido al sistema de gestión de comandas</p>
+                </div>
+                <!-- Header -->
+
+                <!-- Formulario -->
+                <div class="form-section">
+                    <h3 class="mb-4"><i class="fas fa-pencil-alt me-2"></i>Crear Comanda</h3>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="menuSelect" class="form-label">Selecciona platillo o bebida</label>
+                            <select id="menuSelect" class="form-select">
+                                <option value="">Seleccione un elemento del menú</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <label for="cantidad" class="form-label">Cantidad</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="fas fa-hashtag"></i></span>
+                                <input type="number" id="cantidad" class="form-control" min="1" value="1">
+                            </div>
+                        </div>
+                        <div class="col-md-2 mb-3 d-flex align-items-end">
+                            <button id="agregarComanda" class="btn btn-primary w-100"><i class="fas fa-plus me-1"></i>
+                                Agregar</button>
+                        </div>
+                    </div>
+                    <!-- Formulario -->
+
+                    <!-- Tabla de Comandas -->
+                    <div class="px-4">
+                        <h3 class="mb-4"><i class="fas fa-listt me-2"></i>Comandas actuales</h3>
+                        <div class="table-responsive">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Comanda</th>
+                                        <th>Cantidad</th>
+                                        <th>Precio</th>
+                                        <th>Subtotal</th>
+                                        <th>Eliminar</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="tablaComandas">
+                                    <tr class="empty-state">
+                                        <td colspan="5">
+                                            <i class="fas fa-shopping-cart"></i>
+                                            <h5>No hay comandas registradas aun</h5>
+                                            <p class="mb-0">Agrega elementos del menu para iniciar</p>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="total-section">
+                        <h4><i class="fas fa-calculator me-2"></i>Total general: ₡<span id="totalGeneral"></span></h4>
+                    </div>
+                    <!-- Tabla de Comandas -->
+
+                    <!-- Botón Finalizar -->
+                    <div class="text-center pb-4">
+                        <button id="finalizarComanda" class="btn btn-success btn-lg">
+                            <i class="fas fa-check-circle me-2"></i>Finalizar Comanda
+                        </button>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
